@@ -1,0 +1,7 @@
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\bin\Debug\OOP_Question.exe.config
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\bin\Debug\OOP_Question.exe
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\bin\Debug\OOP_Question.pdb
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\obj\Debug\OOP_Question.csproj.AssemblyReference.cache
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\obj\Debug\OOP_Question.csproj.CoreCompileInputs.cache
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\obj\Debug\OOP_Question.exe
+C:\Users\za3em\OneDrive\Desktop\OOP_Question\OOP_Question\obj\Debug\OOP_Question.pdb
